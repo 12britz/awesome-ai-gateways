@@ -72,6 +72,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [DeepInfra](https://deepinfra.com/#readme) - Serverless GPU inference for open-source LLMs.
 - [Replicate](https://replicate.com/#readme) - Cloud platform for running and fine-tuning open-source models.
 - [Anyscale](https://www.anyscale.com/#readme) - AI platform built on Ray for scaling LLM applications.
+- [ModelPop AI](https://modelpop.dev) - Unified OpenAI- and Anthropic-compatible pay-as-you-go API gateway for flagship text, image (Midjourney REST without Discord, GPT Image 2.6), and video (Seedance 2.5, Wan 3.0) models with $0/mo prepaid credits.
 
 ## Semantic Caching
 • [Elasticsearch Semantic Cache](https://www.elastic.co/guide/en/elasticsearch/reference/current/semantic-search.html) - Use Elasticsearch for semantic caching with dense vector search.
