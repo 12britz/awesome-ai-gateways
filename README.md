@@ -71,6 +71,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [Fireworks AI](https://fireworks.ai/#readme) - Fast inference platform optimized for latency and throughput.
 - [DeepInfra](https://deepinfra.com/#readme) - Serverless GPU inference for open-source LLMs.
 - [Replicate](https://replicate.com/#readme) - Cloud platform for running and fine-tuning open-source models.
+- [小辰 AI 中转站](https://api.208314.xyz) - OpenAI-compatible relay gateway (single base URL `https://api.208314.xyz/v1`) for DeepSeek V4, GLM 5.x and Kimi K3 models; email signup, no invitation code. *(operated by the submitter)*
 - [Anyscale](https://www.anyscale.com/#readme) - AI platform built on Ray for scaling LLM applications.
 
 ## Semantic Caching
