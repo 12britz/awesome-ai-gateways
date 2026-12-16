@@ -69,6 +69,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [Maxim AI](https://www.getmaxim.ai/#readme) - End-to-end platform for simulation, evaluation, and monitoring.
 - [Together AI](https://www.together.ai/#readme) - Cloud platform for 200+ open-source models with optimized inference.
 - [Fireworks AI](https://fireworks.ai/#readme) - Fast inference platform optimized for latency and throughput.
+- [Vitrie](https://vitrie.com.tr/) - Managed gateway with a shared API key for OpenAI-compatible and Anthropic-compatible clients and rate-limited free models.
 - [DeepInfra](https://deepinfra.com/#readme) - Serverless GPU inference for open-source LLMs.
 - [Replicate](https://replicate.com/#readme) - Cloud platform for running and fine-tuning open-source models.
 - [Anyscale](https://www.anyscale.com/#readme) - AI platform built on Ray for scaling LLM applications.
