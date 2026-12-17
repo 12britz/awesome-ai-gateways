@@ -57,6 +57,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [AI Firewall](https://github.com/vcal-project/ai-firewall#readme) - Rust OpenAI-compatible gateway using Redis exact cache and Qdrant semantic cache.
 - [Hecate](https://github.com/hecatehq/hecate#readme) - Local AI operations console for supervised agent work with MCP and OpenTelemetry.
 - [Alvus](https://github.com/filariasistrichoglossusmoluccanus49/Alvus#readme) - Lightweight Go proxy for handling AI API rate limits.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel#readme) - MIT-licensed self-hosted AI API gateway (Go/Kratos + React) with an OpenAI-compatible multi-provider relay, per-token billing, user quotas, failover, and usage analytics.
 
 ### Managed Services
 • [AWS API Gateway with Bedrock Integration](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-bedrock.html) - Expose Bedrock models via REST/WebSocket APIs with throttling and auth.
