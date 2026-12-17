@@ -72,6 +72,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [DeepInfra](https://deepinfra.com/#readme) - Serverless GPU inference for open-source LLMs.
 - [Replicate](https://replicate.com/#readme) - Cloud platform for running and fine-tuning open-source models.
 - [Anyscale](https://www.anyscale.com/#readme) - AI platform built on Ray for scaling LLM applications.
+- [MiniMax Direct Relay](https://relay.xawd.my.id/#readme) - Managed relay for MiniMax text reasoning models (M2.7, M2.5, M3, M3.1-Flash and highspeed variants) with OpenAI-compatible and Anthropic-compatible endpoints, per-buyer API keys and prepaid token metering.
 
 ## Semantic Caching
 • [Elasticsearch Semantic Cache](https://www.elastic.co/guide/en/elasticsearch/reference/current/semantic-search.html) - Use Elasticsearch for semantic caching with dense vector search.
