@@ -72,6 +72,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [DeepInfra](https://deepinfra.com/#readme) - Serverless GPU inference for open-source LLMs.
 - [Replicate](https://replicate.com/#readme) - Cloud platform for running and fine-tuning open-source models.
 - [Anyscale](https://www.anyscale.com/#readme) - AI platform built on Ray for scaling LLM applications.
+- [APIClaw](https://apiclaw.biz) - Flat-rate OpenAI-compatible AI API gateway with per-request pricing from $19/mo (500 requests/day) to $129/mo (8,000/day) across 33 AI coding models; works with Claude Code, Cursor, Codex, and Cline, MCP included, free trial of 50 requests with no card required.
 
 ## Semantic Caching
 • [Elasticsearch Semantic Cache](https://www.elastic.co/guide/en/elasticsearch/reference/current/semantic-search.html) - Use Elasticsearch for semantic caching with dense vector search.
