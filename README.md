@@ -187,6 +187,7 @@ Build and manage autonomous agents, long-running tasks, and multi-agent coordina
 - [CrewAI](https://github.com/crewAIInc/crewAI#readme) - Multi-agent framework with LLM routing.
 - [AutoGen](https://github.com/microsoft/autogen#readme) - Microsoft multi-agent framework.
 - [UiPath Maestro](https://www.uipath.com/#readme) - Enterprise orchestrator blending LLM agents with RPA and human-in-the-loop.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## SDKs and Libraries
 • [Replicate SDK](https://replicate.com/docs) - SDK for running and fine-tuning open-source models.
