@@ -59,6 +59,8 @@ Unified API gateways that route requests across multiple LLM providers.
 - [Alvus](https://github.com/filariasistrichoglossusmoluccanus49/Alvus#readme) - Lightweight Go proxy for handling AI API rate limits.
 
 ### Managed Services
+
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration required, uncensored models and abliterated routes; prepaid inference and free MCP model/documentation discovery.
 • [AWS API Gateway with Bedrock Integration](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-bedrock.html) - Expose Bedrock models via REST/WebSocket APIs with throttling and auth.
 • [GCP Apigee AI Gateway](https://cloud.google.com/apigee/docs/api-platform/get-started) - Manage and secure LLM APIs with Apigee's traffic management and analytics.
 
