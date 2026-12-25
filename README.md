@@ -173,6 +173,9 @@ Full visibility into LLM behavior, performance, and costs.
 - [Grafana](https://github.com/grafana/grafana#readme) - Metrics visualization.
 - [Loki](https://github.com/grafana/loki#readme) - Log aggregation for LLM logs.
 - [AgentOps](https://www.agentops.ai/#readme) - Observability for agentic loops with tool usage tracking.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) - Connects LiteLLM and other AI stacks to behavior measurements. [[Apache-2.0]](https://github.com/neomundi-io/neomundi-integrations/blob/main/LICENSE)
+  - The LiteLLM callback captures request and response data for the measurement service.
+  - The public LiteLLM example documents how to attribute signed evidence to a measured interaction.
 
 ## Agentic Orchestration
 • [LangFlow](https://www.langflow.org/) - Visual framework for building agents and agent-based applications.
