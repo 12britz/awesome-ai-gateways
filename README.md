@@ -72,6 +72,7 @@ Unified API gateways that route requests across multiple LLM providers.
 - [DeepInfra](https://deepinfra.com/#readme) - Serverless GPU inference for open-source LLMs.
 - [Replicate](https://replicate.com/#readme) - Cloud platform for running and fine-tuning open-source models.
 - [Anyscale](https://www.anyscale.com/#readme) - AI platform built on Ray for scaling LLM applications.
+- [Prinput](https://prinput.top) - Multi-protocol OpenAI, Anthropic, and native Gemini (/v1beta) AI API gateway covering LLMs plus image/video generation, with public unauthenticated JSON pricing (/api/v1/model-plaza).
 
 ## Semantic Caching
 • [Elasticsearch Semantic Cache](https://www.elastic.co/guide/en/elasticsearch/reference/current/semantic-search.html) - Use Elasticsearch for semantic caching with dense vector search.
